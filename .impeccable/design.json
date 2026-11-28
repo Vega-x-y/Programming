@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-20T00:00:00Z",
+  "title": "Design System: Codexia",
+  "extensions": {
+    "colorMeta": {
+      "deep-ink": { "role": "neutral", "displayName": "Deep Ink", "canonical": "#101a3a", "tonalRamp": ["oklch(15% 0.055 265)", "oklch(25% 0.055 265)", "oklch(37% 0.052 265)", "oklch(49% 0.046 265)", "oklch(61% 0.038 265)", "oklch(73% 0.028 265)", "oklch(85% 0.016 265)", "oklch(95% 0.006 265)"] },
+      "midnight-rail": { "role": "neutral", "displayName": "Midnight Rail", "canonical": "#111a38", "tonalRamp": ["oklch(15% 0.052 265)", "oklch(25% 0.052 265)", "oklch(37% 0.049 265)", "oklch(49% 0.043 265)", "oklch(61% 0.035 265)", "oklch(73% 0.026 265)", "oklch(85% 0.015 265)", "oklch(95% 0.006 265)"] },
+      "secondary-ink": { "role": "neutral", "displayName": "Secondary Ink", "canonical": "#34405d", "tonalRamp": ["oklch(15% 0.036 260)", "oklch(25% 0.036 260)", "oklch(37% 0.035 260)", "oklch(49% 0.032 260)", "oklch(61% 0.027 260)", "oklch(73% 0.021 260)", "oklch(85% 0.013 260)", "oklch(95% 0.005 260)"] },
+      "warm-graph-paper": { "role": "neutral", "displayName": "Warm Graph Paper", "canonical": "#f6f1e7", "tonalRamp": ["oklch(15% 0.018 78)", "oklch(25% 0.018 78)", "oklch(37% 0.018 78)", "oklch(49% 0.017 78)", "oklch(61% 0.016 78)", "oklch(73% 0.014 78)", "oklch(85% 0.012 78)", "oklch(95% 0.009 78)"] },
+      "clean-paper": { "role": "neutral", "displayName": "Clean Paper", "canonical": "#fffdf8", "tonalRamp": ["oklch(15% 0.012 78)", "oklch(25% 0.012 78)", "oklch(37% 0.011 78)", "oklch(49% 0.010 78)", "oklch(61% 0.009 78)", "oklch(73% 0.008 78)", "oklch(85% 0.006 78)", "oklch(95% 0.004 78)"] },
+      "drafting-line": { "role": "neutral", "displayName": "Drafting Line", "canonical": "#c8c1b4", "tonalRamp": ["oklch(15% 0.018 75)", "oklch(25% 0.018 75)", "oklch(37% 0.017 75)", "oklch(49% 0.016 75)", "oklch(61% 0.015 75)", "oklch(73% 0.013 75)", "oklch(85% 0.009 75)", "oklch(95% 0.004 75)"] },
+      "signal-chartreuse": { "role": "primary", "displayName": "Signal Chartreuse", "canonical": "#c8ff22", "tonalRamp": ["oklch(15% 0.12 125)", "oklch(25% 0.16 125)", "oklch(37% 0.20 125)", "oklch(49% 0.23 125)", "oklch(61% 0.24 125)", "oklch(73% 0.23 125)", "oklch(85% 0.19 125)", "oklch(95% 0.09 125)"] },
+      "action-blue": { "role": "secondary", "displayName": "Action Blue", "canonical": "#285ae6", "tonalRamp": ["oklch(15% 0.10 265)", "oklch(25% 0.14 265)", "oklch(37% 0.18 265)", "oklch(49% 0.20 265)", "oklch(61% 0.18 265)", "oklch(73% 0.14 265)", "oklch(85% 0.08 265)", "oklch(95% 0.03 265)"] },
+      "correction-red": { "role": "tertiary", "displayName": "Correction Red", "canonical": "#e9573f", "tonalRamp": ["oklch(15% 0.09 28)", "oklch(25% 0.13 28)", "oklch(37% 0.17 28)", "oklch(49% 0.19 28)", "oklch(61% 0.18 28)", "oklch(73% 0.14 28)", "oklch(85% 0.08 28)", "oklch(95% 0.03 28)"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Expedition Display", "purpose": "One balanced workspace thesis per view." },
+      "headline": { "displayName": "Mission Prompt", "purpose": "The current question inside the mission panel." },
+      "title": { "displayName": "Section Title", "purpose": "Compact route and panel headings." },
+      "body": { "displayName": "Instructional Body", "purpose": "Teaching prose, guidance, and explanations." },
+      "label": { "displayName": "Operational Label", "purpose": "Uppercase navigation groups and terse headings." },
+      "mono": { "displayName": "Instrument Mono", "purpose": "Code, measurements, identifiers, timing, and progress." }
+    },
+    "shadows": [
+      { "name": "mission-lift", "value": "0 14px 30px rgba(16, 26, 58, 0.08)", "purpose": "Quiet separation for the current work surface." },
+      { "name": "action-lift", "value": "0 6px 14px rgba(16, 26, 58, 0.15)", "purpose": "Resting depth for the validation action." },
+      { "name": "drawer-cast", "value": "16px 0 32px rgba(0, 0, 0, 0.25)", "purpose": "Directional depth for the open mobile navigation rail." }
+    ],
+    "motion": [
+      { "name": "state-fast", "value": "150ms ease", "purpose": "Choice borders, fills, and short response shifts." },
+      { "name": "control-standard", "value": "200ms ease", "purpose": "Navigation color and decisive-action lift." },
+      { "name": "drawer-enter", "value": "250ms cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Mobile rail entry and exit." },
+      { "name": "reduced-motion", "value": "0.01ms", "purpose": "Effective transition duration under prefers-reduced-motion." }
+    ],
+    "breakpoints": [
+      { "name": "compact-desktop", "value": "1120px" },
+      { "name": "mobile-navigation", "value": "900px" },
+      { "name": "small-mobile", "value": "620px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Mission Button",
+      "kind": "button",
+      "refersTo": "button-mission",
+      "description": "Validates the current answer using the active terrain color.",
+      "html": "<button class=\"ds-btn-mission\">Valider ma réponse <span aria-hidden=\"true\">→</span></button>",
+      "css": ".ds-btn-mission { align-items:center; background:var(--lime, #c8ff22); border:1px solid var(--ink, #101a3a); box-shadow:0 6px 14px rgba(16,26,58,.15); color:var(--ink, #101a3a); cursor:pointer; display:inline-flex; font:850 12px/1.2 'Manrope Variable','Segoe UI',sans-serif; gap:18px; justify-content:center; min-height:48px; min-width:205px; padding:14px 18px; transition:box-shadow .2s ease,transform .2s ease; } .ds-btn-mission:hover { box-shadow:0 9px 20px rgba(16,26,58,.2); transform:translateY(-2px); } .ds-btn-mission:focus-visible { outline:3px solid var(--blue, #285ae6); outline-offset:3px; } .ds-btn-mission:active { box-shadow:0 4px 10px rgba(16,26,58,.15); transform:translateY(0); }"
+    },
+    {
+      "name": "Field Log Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "A low-priority full-width action for leaving the current log view.",
+      "html": "<button class=\"ds-btn-secondary\">Voir toutes les missions <span aria-hidden=\"true\">→</span></button>",
+      "css": ".ds-btn-secondary { align-items:center; background:transparent; border:1px solid var(--blue, #285ae6); color:var(--blue, #285ae6); cursor:pointer; display:flex; font:800 10px/1.2 'Manrope Variable','Segoe UI',sans-serif; justify-content:space-between; padding:11px; width:100%; } .ds-btn-secondary:hover { background:#edf1ff; } .ds-btn-secondary:focus-visible { outline:3px solid var(--blue, #285ae6); outline-offset:3px; } .ds-btn-secondary:active { background:#dfe7ff; }"
+    },
+    {
+      "name": "Answer Choice",
+      "kind": "input",
+      "refersTo": "choice-default",
+      "description": "A native radio answer presented as a full-row code choice.",
+      "html": "<label class=\"ds-choice\"><input type=\"radio\" name=\"ds-answer\"><span class=\"ds-choice-key\">A</span><code>console.log(score)</code></label>",
+      "css": ".ds-choice { align-items:center; background:var(--paper-2, #fffdf8); border:1px solid #a8a397; color:var(--ink, #101a3a); cursor:pointer; display:grid; gap:12px; grid-template-columns:auto 1fr; min-height:48px; padding:8px 12px; position:relative; transition:border-color .15s ease,background .15s ease,transform .15s ease; } .ds-choice:hover { border-color:var(--ink, #101a3a); transform:translateX(3px); } .ds-choice:has(input:focus-visible) { outline:3px solid var(--blue, #285ae6); outline-offset:2px; } .ds-choice:has(input:checked) { background:#eef2ff; border-color:var(--blue, #285ae6); } .ds-choice input { height:1px; opacity:0; position:absolute; width:1px; } .ds-choice-key { align-items:center; border:1px solid currentColor; display:flex; font:500 10px/1 'JetBrains Mono',monospace; height:28px; justify-content:center; width:28px; } .ds-choice code { font:500 12px/1.4 'JetBrains Mono',monospace; }"
+    },
+    {
+      "name": "Language Navigation Item",
+      "kind": "nav",
+      "refersTo": "navigation-active",
+      "description": "A terrain-aware rail item with monogram, progress, and active color.",
+      "html": "<button class=\"ds-language-item\" aria-current=\"page\"><span class=\"ds-language-mark\">JS</span><span class=\"ds-language-copy\"><span><strong>JavaScript</strong><em>38%</em></span><span class=\"ds-language-progress\"><i></i></span></span><span aria-hidden=\"true\">›</span></button>",
+      "css": ".ds-language-item { align-items:center; background:var(--lime, #c8ff22); border:0; border-radius:12px; color:var(--ink, #101a3a); cursor:pointer; display:flex; gap:11px; padding:11px 10px; text-align:left; width:100%; } .ds-language-item:hover { filter:brightness(.97); } .ds-language-item:focus-visible { outline:3px solid var(--blue, #285ae6); outline-offset:3px; } .ds-language-item:active { filter:brightness(.93); } .ds-language-mark { align-items:center; border:1px solid currentColor; display:flex; flex:0 0 auto; font:700 10px/1 'JetBrains Mono',monospace; height:32px; justify-content:center; width:38px; } .ds-language-copy { flex:1; min-width:0; } .ds-language-copy > span:first-child { align-items:center; display:flex; font:600 13px/1.2 'Manrope Variable','Segoe UI',sans-serif; justify-content:space-between; } .ds-language-copy em { font:500 10px/1 'Manrope Variable','Segoe UI',sans-serif; font-style:normal; } .ds-language-progress { background:color-mix(in srgb,currentColor 20%,transparent); display:block; height:3px; margin-top:7px; overflow:hidden; } .ds-language-progress i { background:currentColor; display:block; height:100%; width:38%; }"
+    },
+    {
+      "name": "Terrain Switcher",
+      "kind": "custom",
+      "description": "The operational selector between fundamentals and ecosystem terrain.",
+      "html": "<div class=\"ds-terrain\" role=\"group\" aria-label=\"Choisis ton terrain\"><button class=\"ds-terrain-option ds-active\"><span>JS</span><b>Fondamentaux</b><small>Le langage</small></button><button class=\"ds-terrain-option\"><span>RE</span><b>React</b><small>Bibliothèque d’interface</small></button></div>",
+      "css": ".ds-terrain { background:var(--paper-2, #fffdf8); border:1px solid var(--ink, #101a3a); display:grid; grid-template-columns:repeat(2,minmax(150px,1fr)); overflow:auto; } .ds-terrain-option { align-items:center; background:transparent; border:0; border-right:1px solid var(--line, #c8c1b4); color:var(--ink, #101a3a); cursor:pointer; display:grid; gap:2px 9px; grid-template-columns:auto 1fr; min-height:68px; padding:10px 13px; text-align:left; } .ds-terrain-option:hover { background:#f0eee7; } .ds-terrain-option:focus-visible { outline:3px solid var(--blue, #285ae6); outline-offset:-3px; } .ds-terrain-option:active,.ds-terrain-option.ds-active { background:var(--ink, #101a3a); color:#fff; } .ds-terrain-option > span { align-items:center; background:var(--lime, #c8ff22); border:1px solid currentColor; color:var(--ink, #101a3a); display:flex; font:800 8px/1 'JetBrains Mono',monospace; grid-row:1/3; height:34px; justify-content:center; min-width:38px; padding:0 5px; } .ds-terrain-option b { font:700 11px/1.2 'Manrope Variable','Segoe UI',sans-serif; } .ds-terrain-option small { color:var(--ink-2, #34405d); font:400 8px/1.2 'Manrope Variable','Segoe UI',sans-serif; } .ds-terrain-option.ds-active small { color:#b8c0d4; }"
+    },
+    {
+      "name": "Mission Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "The current work surface, framed like a page with one restrained lift.",
+      "html": "<article class=\"ds-mission\"><header><span>JS</span><div><small>JAVASCRIPT · MISSION 04</small><strong>Variables & affichage</strong></div><time>≈ 3 min</time></header><div class=\"ds-mission-body\">QUESTION 1 / 4</div></article>",
+      "css": ".ds-mission { background:var(--paper-2, #fffdf8); border:1px solid var(--ink, #101a3a); box-shadow:0 14px 30px rgba(16,26,58,.08); color:var(--ink, #101a3a); } .ds-mission header { align-items:center; border-bottom:1px solid var(--ink, #101a3a); display:flex; gap:13px; padding:16px 18px; } .ds-mission header > span { align-items:center; background:var(--lime, #c8ff22); border:1px solid var(--ink, #101a3a); display:flex; font:800 13px/1 'JetBrains Mono',monospace; height:42px; justify-content:center; min-width:46px; } .ds-mission small,.ds-mission strong { display:block; } .ds-mission small { font:500 9px/1.2 'JetBrains Mono',monospace; margin-bottom:3px; } .ds-mission strong { font:700 17px/1.2 'Manrope Variable','Segoe UI',sans-serif; } .ds-mission time { border:1px solid var(--line, #c8c1b4); font:500 9px/1 'JetBrains Mono',monospace; margin-left:auto; padding:6px 8px; } .ds-mission-body { color:#6b748c; font:700 9px/1.2 'JetBrains Mono',monospace; letter-spacing:.08em; padding:25px 26px; }"
+    },
+    {
+      "name": "Route Step",
+      "kind": "custom",
+      "description": "A current expedition node with an ink core and chartreuse position ring.",
+      "html": "<div class=\"ds-route-step\"><button aria-current=\"step\">4</button><strong>Affichage</strong><span>En cours</span></div>",
+      "css": ".ds-route-step { align-items:center; color:var(--ink, #101a3a); display:flex; flex-direction:column; font-family:'Manrope Variable','Segoe UI',sans-serif; text-align:center; } .ds-route-step button { align-items:center; background:var(--ink, #101a3a); border:2px solid var(--ink, #101a3a); border-radius:50%; box-shadow:0 0 0 5px var(--lime, #c8ff22); color:#fff; cursor:pointer; display:flex; font:500 9px/1 'JetBrains Mono',monospace; height:38px; justify-content:center; width:38px; } .ds-route-step button:hover { transform:translateY(-1px); } .ds-route-step button:focus-visible { outline:3px solid var(--blue, #285ae6); outline-offset:7px; } .ds-route-step button:active { transform:translateY(0); } .ds-route-step strong { font-size:9px; margin-top:8px; } .ds-route-step > span { color:var(--ink-2, #34405d); font-size:7px; margin-top:2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Operate-Mode Expedition Journal",
+    "overview": "Codexia feels like a field manual opened mid-expedition: warm graph paper, annotated measurements, clipped technical labels, and a dark equipment rail that is always ready for the next terrain change. It is practical before it is decorative. Every mark should help a beginner locate their language, understand the current layer of the curriculum, answer one small challenge, and read the result.\n\nThe visual hierarchy is durable and explicit: language → fundamentals or framework (\"Outils & ORM\" for SQL) → mission. The framework selector is an operational terrain switcher, not a promotional carousel. Across every terrain, the exercise loop remains recognizable: question, code, native radio choices, hint, correction, and XP.",
+    "keyCharacteristics": [
+      "Warm graph-paper workspace anchored by a persistent midnight navigation rail.",
+      "Deep ink, one sharp chartreuse signal, and thin angular rules.",
+      "Manrope for approachable interface hierarchy; JetBrains Mono for code, measurements, progress, and operational labels.",
+      "Dense but legible panels that behave like pages, instruments, and log entries rather than floating consumer cards.",
+      "Small rotations, outlined stamps, monograms, and route markers provide the expedition-journal signature."
+    ],
+    "rules": [
+      { "name": "The Signal-Is-State Rule", "body": "Chartreuse marks position, progress, completion, or the next decisive action; it does not wash large passive surfaces.", "section": "colors" },
+      { "name": "The Terrain-Color Rule", "body": "Language and framework colors identify the selected terrain in monograms, badges, and mission actions, while deep ink and paper preserve the shared learning loop.", "section": "colors" },
+      { "name": "The Instrument-Type Rule", "body": "Use JetBrains Mono when content behaves like code, a coordinate, a measurement, an identifier, or a status readout; use Manrope for teaching and navigation prose.", "section": "typography" },
+      { "name": "The Durable-Hierarchy Rule", "body": "Every screen must make language, curriculum layer, and mission visible in that order; responsive changes may relocate the controls but must not flatten that hierarchy.", "section": "layout" },
+      { "name": "The Flat-Until-Operational Rule", "body": "Shadows communicate the current working surface, a decisive action, or a real overlay; they do not decorate ordinary containers.", "section": "elevation" },
+      { "name": "The Angular-Page Rule", "body": "Cards, choices, fields, switches, and buttons remain square; reserve circles for identity or path position and the 12px radius for rail navigation.", "section": "shapes" }
+    ],
+    "dos": [
+      "**Do** preserve the language → fundamentals/framework → mission hierarchy in navigation, page context, and state changes.",
+      "**Do** use chartreuse sparingly for current position, completion, progress, and forward action.",
+      "**Do** pair every feedback color with clear text and an icon or boundary change.",
+      "**Do** keep native radio semantics, visible keyboard focus, and reduced-motion behavior in the exercise loop.",
+      "**Do** let wide route and terrain controls scroll on small screens when compression would damage comprehension."
+    ],
+    "donts": [
+      "**Don't** turn framework selection into promotional cards or detach it from the active language.",
+      "**Don't** replace the field-manual rules with soft floating cards, broad gradients, glass effects, or decorative pill overload.",
+      "**Don't** use JetBrains Mono for teaching paragraphs or Manrope for source code and measurement readouts.",
+      "**Don't** invent distinct exercise patterns per language; keep the question/code/radio/hint/correction/XP loop familiar.",
+      "**Don't** use shadow where a paper change, inverse surface, or 1px structural rule already communicates the layer."
+    ]
+  }
+}
